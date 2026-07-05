@@ -1,1 +1,1 @@
-this is the beginning of my practical aspect
+this is the beginning of my practical aspect and i also merge them
